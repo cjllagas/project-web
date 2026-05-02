@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.98.0"
+  },
+  "name": "project-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1"
+  },
+  "scripts": {
+    "build": "tailwindcss -i ./style.css -o ./output.css",
+    "watch": "tailwindcss -i ./style.css -o ./output.css --watch"
+  }
+}
